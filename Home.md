@@ -56,4 +56,6 @@ HaikuOS (see discussion thread and instructions here https://discuss.haiku-os.or
 
 
 
+https://github.com/PSP-Archive/daveGnukemPSP
+
 Originally created by https://djoffe.com
