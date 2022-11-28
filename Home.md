@@ -15,6 +15,13 @@ https://qa.debian.org/developer.php?login=matteobin@protonmail.com
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1009780
 
 
+https://software.opensuse.org/package/dave_gnukem
+
+https://aur.archlinux.org/packages/dave-gnukem
+
+OS/2 work in progress https://github.com/davidjoffe/dave_gnukem/pull/128
+
+
 ## Spotted Ports (not necessarily listed in ReadMe):
 
 RG350:
@@ -27,3 +34,24 @@ Haiku:
 
 https://github.com/haikuports/haikuports/pull/4498
 
+
+
+OS/2 port by Andreas Peters (~2022/11 merge of ~2020 https://github.com/davidjoffe/dave_gnukem/pull/128)
+
+Debian (work in progress ~2022 - Matteo Bini; https://github.com/enigma9o7, https://github.com/bgermann; Craig Langman)
+
+Bodhi Linux Dec 2021 efforts: https://bodhilinux.boards.net/thread/892/packaged-dave-gnukem-silly-retro
+
+Open Pandora: http://repo.openpandora.org/?page=detail&app=davegnukem-magicsam - release thread: https://pyra-handheld.com/boards/threads/dave-gnukem.79533/ (by https://github.com/sviscapi and https://github.com/ptitseb)
+
+MorphOS [Mar 2018, by Bruno Peloille]: http://www.morphos-storage.net/?page=Games%2FShoot+2D&file=Davegnukem_1.00.lha
+
+Instructions for ClockworkPi GameShell: https://forum.clockworkpi.com/t/lets-play-dave-gnukem/1917 by: https://forum.clockworkpi.com/u/Oet
+
+OpenBSD [Apr 2019 by Dr. Brian Robert Callahan] Callahan https://twitter.com/__briancallahan https://github.com/jasperla/openbsd-wip/commit/e51e3a3b9386365cd0eb8317018463ff4682e0d3 http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/games/gnukem/
+
+HaikuOS (see discussion thread and instructions here https://discuss.haiku-os.org/t/gaming-on-haiku/3928/74) [22 June 2020]
+
+
+
+Originally created by https://djoffe.com
