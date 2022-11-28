@@ -24,6 +24,8 @@ OS/2 work in progress https://github.com/davidjoffe/dave_gnukem/pull/128
 
 ## Spotted Ports (not necessarily listed in ReadMe):
 
+winget https://winget.run/pkg/DavidJoffe/DaveGnukem
+
 RG350:
 
 https://github.com/eduardofilo/RG350_adam_image/wiki/Es:-8.-Ports-de-juegos-compatibles
