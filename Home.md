@@ -10,6 +10,8 @@ Thanks to everyone who has helped with creating ports .. too many people to ment
 
 ## Linux Packages (in various states of development)
 
+https://packages.debian.org/bookworm/davegnukem :)
+
 https://buildd.debian.org/status/package.php?p=davegnukem
 https://qa.debian.org/developer.php?login=matteobin@protonmail.com
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1009780
