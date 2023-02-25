@@ -23,6 +23,9 @@ https://aur.archlinux.org/packages/dave-gnukem
 
 OS/2 work in progress https://github.com/davidjoffe/dave_gnukem/pull/128
 
+Flathub/Flatpak distribution by @Mailaender:
+
+https://flathub.org/apps/details/com.djoffe.gnukem
 
 ## Spotted Ports (not necessarily listed in ReadMe):
 
