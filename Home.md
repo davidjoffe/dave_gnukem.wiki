@@ -23,7 +23,10 @@ https://aur.archlinux.org/packages/dave-gnukem
 
 OS/2 work in progress https://github.com/davidjoffe/dave_gnukem/pull/128
 
-* [Dave Gnukem Flatpak/Flathub distribution](https://flathub.org/apps/details/com.djoffe.gnukem) by [Mailaender](https://github.com/user/Mailaender])
+* [Dave Gnukem Flatpak/Flathub distribution](https://flathub.org/apps/details/com.djoffe.gnukem) by [Mailaender](https://github.com/user/Mailaender)
+
+* [Dave Gnukem on Repology](https://repology.org/project/davegnukem/versions)
+* [Dave Gnukem on Repology](https://repology.org/project/dave_gnukem/versions) (alternative package spelling)
 
 
 
