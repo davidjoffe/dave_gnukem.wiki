@@ -62,7 +62,7 @@ OpenBSD [Apr 2019 by Dr. Brian Robert Callahan] Callahan https://twitter.com/__b
 
 HaikuOS (see discussion thread and instructions here https://discuss.haiku-os.org/t/gaming-on-haiku/3928/74) [22 June 2020]
 
-
+https://github.com/Exarkuniv/Dave-Gnukem-RPI Dave Gnukem for Pi4
 
 https://github.com/PSP-Archive/daveGnukemPSP
 
