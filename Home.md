@@ -34,6 +34,8 @@ OS/2 work in progress https://github.com/davidjoffe/dave_gnukem/pull/128
 
 winget https://winget.run/pkg/DavidJoffe/DaveGnukem
 
+https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DavidJoffe/DaveGnukem MS Windows winget
+
 RG350:
 
 https://github.com/eduardofilo/RG350_adam_image/wiki/Es:-8.-Ports-de-juegos-compatibles
